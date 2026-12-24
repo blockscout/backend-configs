@@ -7,11 +7,5 @@
   },
   "137": {
     "plans_allowed": ["Builder", "Pro", "Business"]
-  },
-  "300": {
-    "plans_allowed": ["Builder", "Pro", "Business"]
-  },
-  "324": {
-    "plans_allowed": ["Builder", "Pro", "Business"]
   }
 }
